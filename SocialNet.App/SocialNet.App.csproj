@@ -1,0 +1,16 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <RootNamespace>SocialNet.App</RootNamespace>
+  </PropertyGroup>
+
+  <!-- SocialNet.Core DLL-д холбогдсон байна -->
+  <ItemGroup>
+    <ProjectReference Include="..\SocialNet.Core\SocialNet.Core.csproj" />
+  </ItemGroup>
+
+</Project>
